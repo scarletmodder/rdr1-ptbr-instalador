@@ -33,9 +33,12 @@ a impressão digital dele.
 1. Baixe o mod no Nexus e extraia o .zip numa pasta.
 2. Baixe o zip do instalador na página de [releases](../../releases/latest) e extraia **dentro da pasta do
    mod**, ao lado do `LEIA-ME.txt` e da pasta `dados`.
-3. Windows: botão direito em `Instalar dublagem.ps1` > **Executar com o PowerShell**. Se o PowerShell
-   perguntar sobre "política de execução", digite S e aperte Enter (vale só para essa execução).
-   Para remover: botão direito em `Remover dublagem.ps1` > **Executar com o PowerShell**.
+3. Windows: dois cliques em `Instalar dublagem.cmd`. Se o Windows mostrar um aviso de segurança,
+   clique em **Executar** (ou em **Mais informações** > **Executar assim mesmo**). O `.cmd` libera
+   scripts só nesta execução e não muda nada no seu Windows.
+   Para remover: dois cliques em `Remover dublagem.cmd`.
+   Não use "Executar com o PowerShell": no Windows 11 atual, com scripts bloqueados (o padrão de
+   fábrica), a janela abre e fecha na hora sem fazer nada.
 4. Linux e Steam Deck (Modo Desktop): abra um terminal na pasta do mod e rode `bash instalar-linux.sh`.
    Para remover: `bash instalar-linux.sh remover`.
 
